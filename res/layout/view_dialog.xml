@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:background="@android:color/transparent"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout
+        android:background="@drawable/dialog_background"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="20.0dip"
+        android:layout_centerInParent="true">
+        <LinearLayout
+            android:orientation="horizontal"
+            android:id="@id/header"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20.0dip"
+            android:layout_marginStart="25.0dip"
+            android:layout_marginEnd="25.0dip">
+            <ImageView
+                android:id="@id/icon"
+                android:padding="4.0dip"
+                android:layout_width="34.0dip"
+                android:layout_height="34.0dip"
+                android:src="@drawable/lock"
+                android:contentDescription="@string/image_desc"
+                android:layout_marginEnd="10.0dip" />
+            <TextView
+                android:textSize="18.0sp"
+                android:textColor="?colorPrimaryText"
+                android:layout_gravity="center_vertical"
+                android:id="@id/title"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/permission_title"
+                android:fontFamily="@font/medium" />
+        </LinearLayout>
+        <TextView
+            android:textSize="16.0sp"
+            android:textColor="?colorPrimaryText"
+            android:id="@id/info"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8.0dip"
+            android:text="@string/permission_info"
+            android:layout_below="@id/header"
+            android:fontFamily="@font/regular"
+            android:layout_alignStart="@id/header"
+            android:layout_alignEnd="@id/header" />
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@id/progress"
+            android:visibility="gone"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12.0dip"
+            android:max="100"
+            android:progress="0"
+            android:indeterminate="true"
+            android:layout_below="@id/info"
+            android:layout_alignStart="@id/info"
+            android:layout_alignEnd="@id/info"
+            android:min="0" />
+        <com.google.android.material.button.MaterialButton
+            android:textSize="14.0sp"
+            android:textColor="?colorPrimary"
+            android:id="@id/positive"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16.0dip"
+            android:layout_marginBottom="6.0dip"
+            android:text="@string/permission_cancel"
+            android:layout_below="@id/progress"
+            android:textAllCaps="false"
+            android:fontFamily="@font/regular"
+            android:paddingStart="8.0dip"
+            android:paddingEnd="8.0dip"
+            android:layout_marginStart="16.0dip"
+            android:layout_toStartOf="@id/negative"
+            style="@style/Widget.MaterialComponents.Button.TextButton.Dialog" />
+        <com.google.android.material.button.MaterialButton
+            android:textSize="14.0sp"
+            android:textColor="?colorPrimary"
+            android:id="@id/negative"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16.0dip"
+            android:layout_marginBottom="6.0dip"
+            android:text="@string/permission_allow"
+            android:layout_below="@id/progress"
+            android:textAllCaps="false"
+            android:fontFamily="@font/regular"
+            android:paddingStart="8.0dip"
+            android:paddingEnd="8.0dip"
+            android:layout_marginStart="10.0dip"
+            android:layout_marginEnd="16.0dip"
+            android:layout_alignParentEnd="true"
+            style="@style/Widget.MaterialComponents.Button.TextButton.Dialog" />
+    </RelativeLayout>
+</RelativeLayout>
